@@ -1,10 +1,11 @@
-# Alastria EPIC will mimic, where possible, Alastria ID User Stories
+**`Alastria EPIC will mimic, where possible, Alastria ID User Stories`**
 
 # 1. Alastria ID Creation Flows
 
 ## US-1.2 Alastria ID Creation *DEPRECATED FOR USERS*
 
 Alastria EPIC no longer needs to create an "Alastria ID" for the user, all the identity related information will be held in the user wallet.
+
 Entitys still need to register their public keys. *TDB* as new procedures, structures and smarcontracts have to be used.
 
 ### AE - US-1.2.1 - User Wallet Creation
