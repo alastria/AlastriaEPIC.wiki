@@ -40,3 +40,5 @@ The goals of Alastria EPIC are within its name as EPIC is the acronym of Enhance
     * Development of code libraries to integrate EPIC into Wallets and Issuers/Relying Parties solutions
 
 
+## eIDAS ARF and Alastria EPIC comparision
+![](https://github.com/alastria/AlastriaEPIC/blob/main/docs/diagrams/Diapositiva3.PNG)
