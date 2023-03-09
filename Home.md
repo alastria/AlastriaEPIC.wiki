@@ -1,4 +1,5 @@
-# Welcome to the Alastria EPIC wiki!
+# Welcome to the Alastria EPIC wiki!!
+![](https://github.com/alastria/AlastriaEPIC/blob/main/docs/diagrams/AlastriaEPIC_logo_small.jpg)
 
 **Alastria EPIC** is the evolution of Alastria ID, a W3C recognized DID method for Self Sovereign Identity.
 The goals of Alastria EPIC are within its name as EPIC is the acronym of Enhanced Privacy Identity Concept. Also the alignment with European regulations, more specifically GDPR and eIDAS 2.0.
