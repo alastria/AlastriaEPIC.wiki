@@ -1,0 +1,1 @@
+![](https://github.com/alastria/AlastriaEPIC/blob/main/docs/diagrams/AlastriaEPIC_logo_small.jpg)
