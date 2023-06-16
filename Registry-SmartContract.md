@@ -31,9 +31,30 @@ Previous _Alastria ID_ statuses mapping:
     * **Ask Owner** -> new status
     * **Revoked** -> **Revoked**
 
+### Aligment with ARF statuses
+eIDAS ARF defines 4 different attestation statuses: Issued, Valid, Revoked, Expired. In order to align ARF's attestation statuses with Alastria EPIC there will be these considerations:
+* Alastria EPIC model manages two different hashes per object, the Issuer/Subject hash for Credentials and the Subject/Service Provider for the Presentations. Other objects like Public Keys will have a single hash recorded by the owner.
 
-## Hashing algorith registy
-Auxiliary to the object status registry there should be a Hashing algorith registy. This registry will hold:
+* Issued:
+    * When the credential hash by the issuer has status **Valid** or **Ask Owner** AND
+    * credential hash by the subject is **Valid** or **Ask Owner** AND
+    * the current date is before the "nbf" attribute. 
+* Valid:
+    * When the credential hash by the issuer has status **Valid** or **Ask Owner** AND
+    * credential hash by the subject is **Valid** or **Ask Owner** AND
+    * the current date is after "nbf" and before "exp" attribute.
+* Revoked:
+    * When the credential hash by the issuer has status **Revoked** AND
+    * credential hash by the subject is **Revoked**.
+* Expired:
+    * When the credential hash by the issuer has status **Valid** or **Ask Owner** AND
+    * credential hash by the subject is **Valid** or **Ask Owner** AND
+    * the current date is before the "nbf" attribute AND
+    * the current date is after "exp" attribute.
+
+
+## Hashing algorithm registry
+Auxiliary to the object status registry there should be a Hashing algorithm registry. This registry will hold:
 * **Object type** (Credential, Presentation, DID, PublicKey, etc)
 * **Algorithm** Hashing algorithm for that object type
 * **Use start date** the date when the listed algorithm is the recommended
