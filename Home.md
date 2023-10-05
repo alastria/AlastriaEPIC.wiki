@@ -10,7 +10,7 @@ The goals of Alastria EPIC are within its name as EPIC is the acronym of Enhance
 
 [Hands on with model and code](https://vimeo.com/798758359/4665aeb550)
 
-[PPT on Alastria EPIC](https://github.com/alastria/AlastriaEPIC/blob/main/docs/Alastria%20EPIC%20redux_V0.4.pptx)
+[PPT on Alastria EPIC](https://github.com/alastria/AlastriaEPIC/blob/main/docs/Alastria%20EPIC%20-%20Tech%20Gossip%20V0.8%20TrustChain%20-%20Share.pdf)
 
 ## Supporting Standards
 
