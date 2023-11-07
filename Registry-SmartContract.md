@@ -1,6 +1,11 @@
 _From the Alastria Architecture meeting_
 [2023-01-28 Alastria ID architecture meeting](https://alastria.atlassian.net/wiki/spaces/ALASTRIAID/pages/599031809/2023-01-18+Meeting+notes+Arquitectura+-+Presencial+Hibrida)
 
+**Note 2023-11-07**
+The object registry is a hash -> status registry, this simple mapping works but has a design flaw: if the status registry is optional anyone that has access to the object could calculate the hash and therefore could register the status, without beign the issuer of the subject.
+In order to avoid this the register function should take as input a signature of the object, from the signature extract the address, so only the signer is able to register the status and then from the signature calculate the hash to register the status. THIS NEEDS A REVIEW AND DESIGN.
+
+
 ## There will be a single object status registry
 This registry may hold any object status: this includes but not limited to Credentials, Presentations, DIDs and Public Keys.
 * Objects are represented by its hash.
